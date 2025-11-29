@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: #373B44;
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #4286f4, #373B44);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #4286f4, #373B44);
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+.logoImg{
+    width: 150px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin: -10px 0 -8px 0;
+}
+.ContentArea{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+#signup, #login{
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+}
+.btnDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -20px;
+}
+.rainbow-text {
+   background: linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet, red);
+   background-clip: text;
+   color: transparent;
+   font-size: 40px;
+}
+#loginModal h5{
+    color: #1764f3;
+    text-align: center;
+}
+.logoImg:hover{
+cursor: pointer;
+}
+.navbar-nav{
+    gap: 80px;
+}
+.container-fluid{
+    padding-left: 50px;
+    padding-right: 50px;
+margin-top: 20px;
+}
+.cardsContainer{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    gap: 130px;
+}
+.cardsContainer h5{
+    text-align: center;
+}

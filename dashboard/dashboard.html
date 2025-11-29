@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <img class="logoImg" src="../Assets/Logo.jpg" alt="">
+            <a class="navbar-brand" href="#">finance <span>Flow |</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Transactions
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Purchase Order</a></li>
+                            <li><a class="dropdown-item" href="#">Sales Order</a></li>
+                            <li><a class="dropdown-item" href="#">
+                                    <hr>
+                                </a></li>
+                            <li><a class="dropdown-item" href="#">Purchase Invoice</a></li>
+                            <li><a class="dropdown-item" href="#">Sales Invoice</a></li>
+                            <li><a class="dropdown-item" href="#">
+                                    <hr>
+                                </a></li>
+                            <li><a class="dropdown-item" href="#">Payments</a></li>
+                            <li><a class="dropdown-item" href="#">Receipts</a></li>
+                            <li><a class="dropdown-item" href="#">General Vouchers</a></li>
+                        </ul>
+                        <!-- <a class="nav-link active" aria-current="page" href="#">Transactions</a> -->
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Reports
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Chart of Accounts</a></li>
+                            <li><a class="dropdown-item" href="#">Ledger Reports</a></li>
+                            <li><a class="dropdown-item" href="#">
+                                    <hr>
+                                </a></li>
+                            <li><a class="dropdown-item" href="#">Stock Report</a></li>
+                            <li><a class="dropdown-item" href="#">Stock Ledger</a></li>
+                            <li><a class="dropdown-item" href="#">
+                                    <hr>
+                                </a></li>
+                            <li><a class="dropdown-item" href="#">Audit Trial</a></li>
+                            <li><a class="dropdown-item" href="#">Trial Balance</a></li>
+                            <li><a class="dropdown-item" href="#">P & L Report </a></li>
+                        </ul>
+                        <!-- <a class="nav-link active" aria-current="page" href="#">Transactions</a> -->
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Setups</a>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Dashboard Items -->
+    <div class="container-fluid">
+        <div class="cardsContainer">
+            <div class="card text-white bg-primary mb-3" style="max-width: 18rem;">
+                <!-- <div class="card-header">Sales</div> -->
+                <div class="card-body">
+                    <h5 class="card-title">Total Sales</h5>
+                    <p class="card-text">$35,260</p>
+                </div>
+            </div>
+            <div class="card text-white bg-secondary mb-3" style="max-width: 18rem;">
+                <!-- <div class="card-header">Header</div> -->
+                <div class="card-body">
+                    <h5 class="card-title">Receiveables</h5>
+                    <p class="card-text">$12,480</p>
+                </div>
+            </div>
+            <div class="card text-white bg-success mb-3" style="max-width: 18rem;">
+                <!-- <div class="card-header">Header</div> -->
+                <div class="card-body">
+                    <h5 class="card-title">Payables</h5>
+                    <p class="card-text">$8,320</p>
+                </div>
+            </div>
+            <div class="card text-white bg-danger mb-3" style="max-width: 18rem;">
+                <!-- <div class="card-header">Header</div> -->
+                <div class="card-body">
+                    <h5 class="card-title">Expenses</h5>
+                    <p class="card-text">$4,150</p>
+                </div>
+            </div>
+            <!-- <div class="card text-dark bg-warning mb-3" style="max-width: 18rem;">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Warning card title</h5>
+        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+      </div>
+    </div>
+    <div class="card text-dark bg-info mb-3" style="max-width: 18rem;">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Info card title</h5>
+        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+      </div>
+    </div>
+    <div class="card text-dark bg-light mb-3" style="max-width: 18rem;">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Light card title</h5>
+        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+      </div>
+    </div>
+    <div class="card text-white bg-dark mb-3" style="max-width: 18rem;">
+      <div class="card-header">Header</div>
+      <div class="card-body">
+        <h5 class="card-title">Dark card title</h5>
+        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+      </div>
+    </div> -->
+        </div>
+    </div>
+    <hr>
+    <!-- Modals -->
+    <!-- Transactions -->
+    <!-- Purchase Order -->
+    <!-- Sales Order -->
+    <!-- Purchase Voucher -->
+    <!-- Sales Invoice -->
+    <!-- Receipt Voucher -->
+    <!-- Payment Voucher -->
+    <!-- General Vouchers -->
+    <script type="module" src="dashboard.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/2.1.2/sweetalert.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+
+</html>
